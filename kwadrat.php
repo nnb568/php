@@ -9,7 +9,7 @@
 <?php 
 $miesiac= rand(1,15);?>
 <h1><?=$miesiac?></h1>    
-<h3 style="border: 2 0 2 0;"> 
+<h3 style="border: 2px 0px 2px 0px dashed;"> 
 <?php 
 switch ($miesiac) {
     case 1: 
