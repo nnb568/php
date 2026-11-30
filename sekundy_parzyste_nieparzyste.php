@@ -6,6 +6,9 @@
     <title>Document</title>
 </head>
 <body>
-    <p style="font-size: 220px; font-weight: bold; text-align: center; border: 222;"></p>
+    <?php 
+    $sekunda = 
+    ?>
+    <p style="font-size: 220px; font-weight: bold; text-align: center; border: 20px solid <?=$color?>;"></p>
 </body>
 </html>
