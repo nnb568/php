@@ -8,8 +8,8 @@
 <body>
 <?php 
 $miesiac= rand(1,15);?>
-<h1><?=$miesiac?></h1>    
-<h3 style="border: 2px 0px 2px 0px dashed;"> 
+<h1 style="text-align: center; border-top: 4px dotted red; border-bottom: 4px dotted red;"><?=$miesiac?></h1>    
+<h3 style="text-align: center; border-top: 2px dashed pink; border-bottom: 2px dashed pink; font-style: italic ; "> 
 <?php 
 switch ($miesiac) {
     case 1: 
