@@ -9,7 +9,7 @@
 <?php 
 $miesiac= rand(1,15);?>
 <h1><?=$miesiac?></h1>    
-<h3> 
+<h3 style="border: 2 0 2 0;"> 
 <?php 
 switch ($miesiac) {
     case 1: 
@@ -33,7 +33,7 @@ switch ($miesiac) {
         echo "IV";
         break; 
     default:
-    echo"Bł     ędny numer miesiąca"     ;}?>   
+    echo"Błędny numer miesiąca";}?>   
 kwartał</h3>
 </body>
 </html>
