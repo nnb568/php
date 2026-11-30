@@ -7,8 +7,13 @@
 </head>
 <body>
     <?php 
-    $sekunda = date("%s");
+    $sekunda = date("s");
+    $czas = date("H:i:s");
+    if ($sekunda%2 == 0) 
+        $color = "red";
+    else 
+        $color = "blue";    
     ?>
-    <p style="font-size: 220px; font-weight: bold; text-align: center; border: 20px solid <?=$color?>;"></p>
+    <p style="font-size: 220px; font-weight: bold; text-align: center; color: <?=$color?>; border: 20px solid <?=$color?>;"><?= $czas?> </p>
 </body>
 </html>
