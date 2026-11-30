@@ -7,7 +7,7 @@
 </head>
 <body>
     <?php 
-    $sekunda = 
+    $sekunda = date("%s");
     ?>
     <p style="font-size: 220px; font-weight: bold; text-align: center; border: 20px solid <?=$color?>;"></p>
 </body>
