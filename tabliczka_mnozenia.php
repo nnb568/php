@@ -26,7 +26,6 @@
         for ($i=1; $i < 122; $i++) { 
             $value = ($i == 1) ? "X" : $i-1;
             $style = ($i == 1 or $i <12 && $i>1 or ($i != 1 && $value % 11 == 0 )) ? "background-color: burlywood; font-weight: bold;" : "background-color: beige;text-align: center;" ;
-           # $value = ($i <12 && $i>2) ? $value : $value;
             $a = ($i % 11 != 1) ? (($i - 1) % 11) : $a;
             $b = ($value != "X" && $value % 11 == 0 ) ? $value / 11 : $b;
             $value = ($value != "X" && $i % 11 == 1 ) ? $b : $value;
