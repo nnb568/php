@@ -5,7 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        
+        table{
+            border-collapse: collapse;
+        }
+        td{
+            border: solid 2px black;
+            padding: 20px;
+        }
     </style>
 </head>
 <body>
@@ -15,7 +21,7 @@ $days = date("t")
 
  ?>
 <table>
-    <title><?= $days ?></title>
+    <caption><?= $days ?></caption>
             <?php 
         $diff = abs(28 - $days) ; 
         for ($i = 1; $i <= $days; $i++) { 
